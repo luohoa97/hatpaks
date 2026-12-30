@@ -1,0 +1,1 @@
+qview 7.1-2 is built from https://github.com/luohoa97/Minux2/tree/08730a42b71d654357ab356ea5fc56105d7203d2bdccb4a24f16c1b3db86c083
