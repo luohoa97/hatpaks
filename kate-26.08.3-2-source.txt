@@ -1,0 +1,1 @@
+kate 26.08.3-2 is built from https://github.com/luohoa97/Minux2/tree/4138841b480d1df30a31978f49c19d6a792335e3efb835fb0cb63571fe1b8041
