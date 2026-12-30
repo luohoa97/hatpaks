@@ -1,18 +1,18 @@
 key 5125050584e1fbfbeb3e6c40fa319db6460f20eb22f5ea4e8d7fd7568064bc07
 minux repository
 title Programs for Minux
-number 1798639077
-hash e64c80e4d33e5d6f1289e6677c5e7e146b671868f223841b2d7f7fd8988c8f7e
-signature e2d36eb6b6b2f49e64396ed1bac61eff5e17e1018f6916344c4ef6aba749928d5db444036e39da65c1f48d53d72c0faa9d6e3e883f475fc50c0130e6840ad807
-ark 1798638967 22599680 aae2581285b2b0d5a9b5f0a05ea24f6e50217af4410121f1f64baa8c7799fa63 ark-26.08.3-2.hatpak 26.08.3-2 Looks into archives such as .zip and .tar.gz, and unpacks them
+number 1798642339
+hash 1ab5092e4d8fe856ff3ac6148df20433c00103c1a83fa80e4b79e2cafd3bf1b3
+signature 12fee478972bd537f5fefcd742271e88bbc7d502a358e9a8a0d4f036b6fa246e58a6b1b80faa5ce36f7eba476e49b93b9874dec684d47c07a9852cdec73edc07
+ark 1798642247 22617088 ecdc3b8905dc9790c3ceee70a0d38b01efad7cf7a4714290fa1566ccd6c1b340 ark-26.08.3-3.hatpak 26.08.3-3 Looks into archives such as .zip and .tar.gz, and unpacks them
 chromium 1798624068 162340352 a17415cf38f6df4538771e0eb8c2b340c183b31a43c0fd1e94945e0a2764af31 https://github.com/luohoa97/Minux2/releases/download/chromium/chromium-159.0.8154.107.hatpak 159.0.8154.107 The web browser that Chrome is made from
 doom 1798630198 10698240 1b0e267481fa63ba365185a0727af60721449d93a038e04ac626d62f4fae3874 doom-1.0.hatpak 1.0 Hell, but in 1993
 featherpad 1798636419 11041792 32697d267a6aa980350dbd2345fe82f408bbef13604882c80ad4ff2e2000a0f0 featherpad-1.6.4-2.hatpak 1.6.4-2 A text editor
 gottet 1798594949 9950720 3999dfc3a8200ef5f4dfcc5baf42bebf71e0cbbb4bc85a923459a2cdaa135fd1 gottet-1.2.8.hatpak 1.2.8 A game of falling blocks
-gwenview 1798638993 23847936 f4ed589305b8dd852821dbf73ef5ae9f739a48519341be769aa55209f52b8c31 gwenview-26.08.3-2.hatpak 26.08.3-2 Shows pictures, and crops, turns and resizes them
-kate 1798639020 24802304 fb7b16c111d37ead5371f9472ded18f573ca574d4d75322662b4b822f96d9243 kate-26.08.3-2.hatpak 26.08.3-2 KDE's text editor, with colors for hundreds of languages
+gwenview 1798642269 23870464 78d9e52c0360cf5eaa19b4b0303b87484f73f57739dded97d56ce54f7688d570 gwenview-26.08.3-3.hatpak 26.08.3-3 Shows pictures, and crops, turns and resizes them
+kate 1798642291 24820224 18651a3c01ccfca28a8d70b58b47784c0c58c21fcb91fa6ae066425defe111d4 kate-26.08.3-3.hatpak 26.08.3-3 KDE's text editor, with colors for hundreds of languages
 kcalc 1798629947 22118912 755f9eeccfc7dab9b249b81c67cea2702c5a377e71fb0ebb30d0cb944a906195 kcalc-26.08.3.hatpak 26.08.3 KDE's calculator, also for science, statistics and bits
-okular 1798639048 25013760 12537a74a36b52e52d205276482d530d51a85847b541181c95a5ba687687f5c6 okular-26.08.3-2.hatpak 26.08.3-2 Reads PDFs, e-books, comics and other documents
+okular 1798642314 25035264 3e0cb285157e3d07688901a47c27439147e9c72833c01f1bf4da09a336585834 okular-26.08.3-3.hatpak 26.08.3-3 Reads PDFs, e-books, comics and other documents
 qpdfview 1798636432 11686400 d7fce6cdcc696674721cf882451288d4f8ab816ffd1a21084a953f98a73b6b8a qpdfview-0.5.0-2.hatpak 0.5.0-2 Shows PDFs
 qview 1798636446 10757632 2afd2ba58637a3524091eacea4125d8f0583c6e9faa830866c430206a5c9588c qview-7.1-2.hatpak 7.1-2 Shows pictures
 simsu 1798611566 10272256 3d08078f2c8e07d38895947cfee9c60777be2329e27dbe85cbdcfb69ca73b2a7 simsu-1.4.8.hatpak 1.4.8 Sudoku
