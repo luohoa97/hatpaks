@@ -1,11 +1,11 @@
 key 5125050584e1fbfbeb3e6c40fa319db6460f20eb22f5ea4e8d7fd7568064bc07
 minux repository
 title Programs for Minux
-number 1798642339
-hash 1ab5092e4d8fe856ff3ac6148df20433c00103c1a83fa80e4b79e2cafd3bf1b3
-signature 12fee478972bd537f5fefcd742271e88bbc7d502a358e9a8a0d4f036b6fa246e58a6b1b80faa5ce36f7eba476e49b93b9874dec684d47c07a9852cdec73edc07
+number 1798643274
+hash e25ed218250870726e05fc287107d0ad56512210d745743ebf4b8d63ded89d70
+signature 3670992bea334742def2fdc31fcd49165d0c72398b6a513de9c15d15f94d0c20af94572acd74dd3d4cddccadf5c0716410111ad6ee1f9a6d944bd039a38a560d
 ark 1798642247 22617088 ecdc3b8905dc9790c3ceee70a0d38b01efad7cf7a4714290fa1566ccd6c1b340 ark-26.08.3-3.hatpak 26.08.3-3 Looks into archives such as .zip and .tar.gz, and unpacks them
-chromium 1798624068 162340352 a17415cf38f6df4538771e0eb8c2b340c183b31a43c0fd1e94945e0a2764af31 https://github.com/luohoa97/Minux2/releases/download/chromium/chromium-159.0.8154.107.hatpak 159.0.8154.107 The web browser that Chrome is made from
+chromium 1798643070 172075520 1d827ec40e6d2514d10035420279bb414281e066898fdb0463d23eeea1a96bae https://github.com/luohoa97/Minux2/releases/download/chromium/chromium-159.0.8154.107-2.hatpak 159.0.8154.107-2 The web browser that Chrome is made from
 doom 1798630198 10698240 1b0e267481fa63ba365185a0727af60721449d93a038e04ac626d62f4fae3874 doom-1.0.hatpak 1.0 Hell, but in 1993
 featherpad 1798636419 11041792 32697d267a6aa980350dbd2345fe82f408bbef13604882c80ad4ff2e2000a0f0 featherpad-1.6.4-2.hatpak 1.6.4-2 A text editor
 gottet 1798594949 9950720 3999dfc3a8200ef5f4dfcc5baf42bebf71e0cbbb4bc85a923459a2cdaa135fd1 gottet-1.2.8.hatpak 1.2.8 A game of falling blocks
